@@ -2,4 +2,4 @@ Welcome to the `usage` wiki!
 
 See:
 
-- [Contributing](https://github.com/google/stagehand/wiki/Contributing)
+- [Contributing](https://github.com/dart-lang/usage/wiki/Contributing)
